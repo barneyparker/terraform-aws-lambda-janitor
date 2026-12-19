@@ -1,18 +1,36 @@
 {
   "name": "terraform-aws-lambda-janitor",
-  "version": "1.0.0",
+  "version": "3.1.0",
   "description": "Clean up unused Lambda function in the current AWS Account.",
+  "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "prepare": "husky",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "dependencies": {
-    "@aws-sdk/client-lambda": "^3.577.0",
-    "eslint": "^9.2.0",
-    "eslint-plugin-jsdoc": "^48.2.5",
-    "globals": "^15.2.0"
+  "devDependencies": {
+    "@aws-sdk/client-lambda": "^3.1194.0",
+    "@eslint/js": "^10.0.1",
+    "@smithy/types": "^4.21.0",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jsdoc": "^65.8.8",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3"
   }
 }
